@@ -1,0 +1,8 @@
+# Summary-Statistics
+
+## Summary-Statistics
+
+### Enable Module
+
+<video width="600" controls><source src="/jasp-video-library/assets/videos/Summary-Statistics/Summary_Statistics_1_Enable-Module.mp4" type="video/mp4">Your browser does not support the video tag.</video>
+
